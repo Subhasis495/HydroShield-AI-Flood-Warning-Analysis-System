@@ -68,7 +68,7 @@ const parseCookies = (req) => {
 const setRefreshCookie = (res, refreshToken) => {
   res.cookie('hs_refresh_token', refreshToken, {
     httpOnly: true,
-    sameSite: 'lax',
+    sameSite: NODE_ENV === 'production' ? 'none' : 'lax',
     secure: NODE_ENV === 'production',
     maxAge: REFRESH_COOKIE_MAX_AGE_MS,
     path: '/api/auth'
@@ -78,7 +78,7 @@ const setRefreshCookie = (res, refreshToken) => {
 const clearRefreshCookie = (res) => {
   res.clearCookie('hs_refresh_token', {
     httpOnly: true,
-    sameSite: 'lax',
+    sameSite: NODE_ENV === 'production' ? 'none' : 'lax',
     secure: NODE_ENV === 'production',
     path: '/api/auth'
   });

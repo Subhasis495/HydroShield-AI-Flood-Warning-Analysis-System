@@ -1,0 +1,48 @@
+services:
+  - type: web
+    name: hydroshield-ml
+    runtime: python
+    rootDir: ml
+    buildCommand: pip install -r requirements-serving.txt
+    startCommand: uvicorn serving.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: LOG_LEVEL
+        value: INFO
+
+  - type: web
+    name: hydroshield-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: ML_API_URL
+        sync: false
+      - key: WEATHER_API_KEY
+        sync: false
+      - key: WEATHER_API_BASE_URL
+        value: https://api.weatherapi.com/v1
+      - key: RESEND_API_KEY
+        sync: false
+      - key: ALERT_FROM_EMAIL
+        sync: false
+      - key: ALERT_RECIPIENT_EMAIL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false

@@ -98,7 +98,7 @@ const SOURCES = [
     badge: 'ML PREDICTION ENGINE',
     badgeColor: 'bg-pink-500/10 text-pink-400 border-pink-500/30',
     title: 'Dual-Branch Spatial-Temporal CNN-LSTM & Sequential LSTM',
-    url: 'http://localhost:8000/docs',
+    url: 'https://hydroshield-ml.onrender.com/docs',
     purpose: 'Predict future flood risk (flood_probability, risk_level) over an actionable 6-hour prediction horizon.',
     cadence: 'On-demand inference & scheduled hourly execution',
     authType: 'Internal FastAPI Microservice',

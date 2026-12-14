@@ -1,0 +1,62 @@
+{
+  "model_name": "lstm_flood_classifier",
+  "model_version": "lstm_v2.0_synthetic_demo",
+  "data_source": "SYNTHETIC",
+  "is_demo_model": true,
+  "level_unit": "m",
+  "level_resolution": "hourly",
+  "sequence_length": 24,
+  "horizon_hours": 6,
+  "feature_columns": [
+    "rainfall_1h",
+    "rainfall_3h",
+    "rainfall_6h",
+    "rainfall_12h",
+    "rainfall_24h",
+    "rainfall_72h",
+    "river_level",
+    "river_level_change_1h",
+    "river_level_change_3h",
+    "river_level_change_6h",
+    "distance_to_danger",
+    "distance_to_warning",
+    "temperature",
+    "humidity"
+  ],
+  "decision_threshold": 0.23076923191547394,
+  "risk_thresholds": {
+    "MODERATE": 0.3,
+    "HIGH": 0.6,
+    "CRITICAL": 0.85
+  },
+  "calibrated": true,
+  "default_warning_level": 48.6,
+  "default_danger_level": 49.6,
+  "threshold_method": "CWC gauge levels from station config (verify!)",
+  "station": {
+    "location_id": "CWC_PATNA_001",
+    "name": "Gandhighat (Patna)",
+    "river": "Ganga",
+    "latitude": 25.6207,
+    "longitude": 85.1764,
+    "warning_level_m": 48.6,
+    "danger_level_m": 49.6
+  },
+  "max_level_jump_per_hour": 1.5,
+  "min_history_hours": 95,
+  "trained_utc": "2026-12-12T12:11:50.283566+00:00",
+  "split": {
+    "train_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "val_year": 2022,
+    "test_year": 2023,
+    "embargo_hours": 6
+  },
+  "note": "DEMO MODEL trained on synthetic data - do not use for real alerts."
+}

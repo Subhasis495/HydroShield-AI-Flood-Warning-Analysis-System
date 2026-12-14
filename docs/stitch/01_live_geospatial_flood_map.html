@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}@keyframes pulse-slow{0%,100%{opacity:1}50%{opacity:0.35}}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline-variant": "#3c494d", "primary-fixed-dim": "#00d9ff", "inverse-on-surface": "#243144", "on-surface-variant": "#bbc9ce", "primary": "#afecff", "tertiary-fixed-dim": "#adc7ff", "surface-container-lowest": "#020f20", "surface-variant": "#283549", "inverse-primary": "#00687b", "inverse-surface": "#d5e3fc", "error": "#ffb4ab", "on-primary-fixed": "#001f26", "secondary": "#c7fff0", "on-background": "#d5e3fc", "tertiary": "#d8e3ff", "surface-container-highest": "#283549", "primary-fixed": "#aeecff", "on-primary": "#003641", "surface": "#051425", "outline": "#859398", "on-secondary": "#00382f", "on-surface": "#d5e3fc", "on-tertiary": "#002e68", "on-error": "#690005", "tertiary-container": "#adc7ff", "on-tertiary-container": "#0050a9", "surface-container": "#122032", "surface-container-low": "#0e1c2e", "on-primary-fixed-variant": "#004e5d", "on-error-container": "#ffdad6", "primary-container": "#00d9ff", "on-secondary-fixed-variant": "#005144", "surface-dim": "#051425", "on-tertiary-fixed": "#001a41", "on-secondary-fixed": "#00201a", "surface-container-high": "#1d2b3d", "secondary-fixed-dim": "#00dfc1", "surface-tint": "#00d9ff", "on-primary-container": "#005b6c", "tertiary-fixed": "#d8e2ff", "secondary-fixed": "#26fedc", "on-tertiary-fixed-variant": "#004493", "on-secondary-container": "#006a5a", "secondary-container": "#00f2d1", "background": "#051425", "surface-bright": "#2c3a4d", "error-container": "#93000a" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter-desktop": "1rem", "margin": "1rem", "space-lg": "1.25rem", "space-xl": "2rem", "space-xs": "0.25rem", "space-md": "0.75rem", "gutter": "0.75rem", "space-sm": "0.5rem", "margin-desktop": "1.5rem" }, "fontFamily": { "telemetry-value-md": [ "Space Grotesk" ], "headline-sm": [ "Space Grotesk" ], "body-sm": [ "Inter" ], "body-lg": [ "Inter" ], "headline-xl": [ "Space Grotesk" ], "label-caps": [ "Space Grotesk" ], "body-md": [ "Inter" ], "headline-lg": [ "Space Grotesk" ], "telemetry-value-lg": [ "Space Grotesk" ], "label-mono": [ "Space Grotesk" ], "headline-md": [ "Space Grotesk" ], "headline-xl-mobile": [ "Space Grotesk" ] }, "fontSize": { "telemetry-value-md": [ "16px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "headline-sm": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-sm": [ "11px", { "lineHeight": "16px", "fontWeight": "400" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "headline-xl": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "label-caps": [ "10px", { "lineHeight": "12px", "letterSpacing": "0.12em", "fontWeight": "700" } ], "body-md": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-lg": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "telemetry-value-lg": [ "28px", { "lineHeight": "32px", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "label-mono": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" } ], "headline-md": [ "18px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" } ], "headline-xl-mobile": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-16 z-50 bg-surface-container-low/90 backdrop-blur-xl border-b border-primary/20 shadow-[0_4px_20px_rgba(0,0,0,0.5)]"><div class="w-full h-full px-gutter-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="HydroShield AI Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDF1u3V-jrzY3qPXkqY8IBNrHD4CoBC9_gPMxaFYgG5uD4W_AX00cQ_k6ZbSKd3BOu53VU-g_e6H5RczgsxgtG55iu0_K-BcKqL76NtoZDQDSu6NG_NdfdhmQMYYLpHS4FNeB6XhmFt7ODo79t7jTVGrbnJa2qRe-F2EVGEfXmbsymKnbVgKsKY93V6H4Y8mTRUUGNfpOeg4B8N1baCISrzoVKkMRmV_yTcA4Yk3t-9"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-wider uppercase font-bold">HYDROSHIELD // AI DISASTER INTEL</span><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span><span class="font-label-caps text-label-caps text-secondary-fixed-dim uppercase tracking-wider">DEFCON 3 - ELEVATED VIGILANCE</span></div></div></div><div class="hidden xl:flex items-center gap-space-lg px-space-md py-space-xs bg-surface-container/60 rounded border border-primary/10"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-sm text-primary-fixed-dim">my_location</span><span class="font-headline-sm text-headline-sm text-on-surface">Sector 07: Lower Mississippi Basin &amp; Delta</span></div><span class="font-label-mono text-label-mono text-outline">LAT 29.9511° N / LON 90.0715° W</span></div><div class="h-6 w-px bg-outline-variant"></div><div class="flex flex-col"><span class="font-label-caps text-label-caps text-outline uppercase">Live Telemetry Feed</span><span class="font-label-mono text-label-mono text-primary">UTC 14:32:08 • ML INFERENCE: 42ms • SATELLITE: SENTINEL-1C ONLINE</span></div></div><div class="flex items-center gap-space-md shrink-0"><button class="flex items-center gap-space-xs px-space-sm py-space-xs bg-error-container text-on-error-container border border-error/40 rounded shadow-[0_0_12px_rgba(255,64,87,0.35)] hover:bg-error hover:text-on-error transition-colors" type="button"><span class="material-symbols-outlined text-sm">emergency_share</span><span class="font-label-caps text-label-caps uppercase">TRIGGER EVAC WARNING</span></button><div class="flex items-center gap-space-xs border-l border-r border-outline-variant px-space-sm"><button aria-label="Alerts" class="relative p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute -top-1 -right-1 px-1 bg-error text-on-error font-label-caps text-label-caps rounded-full font-bold">3</span></button><button aria-label="Audio Alerts" class="p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded" type="button"><span class="material-symbols-outlined">volume_up</span></button></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="hidden md:flex flex-col text-right"><span class="font-label-caps text-label-caps text-primary-fixed uppercase font-bold">DIR. E. REED</span><span class="font-label-mono text-label-mono text-outline">GEOSPATIAL OPS</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover border border-primary/40 ring-1 ring-primary-fixed-dim/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1rL745fxfl4Y3hudZJkqftFp1zmjg87nPHnjgYTODzAzxGdaT6HE8Se7gDgUzjomiLiecYCeOY9t3M3CITxlj_hT7sLTOyBri988gGB2znA8qfpWkU6Hb1Mt0NUar1cuEPJv9DUQyQ9Rw-ULC-XHY8klxTW2v4MjLGfmn0ebgTF6vSAyrXqwftrSUu2704METWUrm-2wdBs8HyvLk6qHFW6mwi8q10Wl2UL7Y06I"/></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-64 bg-surface-container-low/95 backdrop-blur-xl border-r border-primary/15 z-40 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col pt-space-md"><div class="px-space-md pb-space-sm mb-space-xs border-b border-primary/10 flex items-center justify-between"><span class="font-label-caps text-label-caps uppercase text-outline tracking-widest">PRIMARY NAVIGATION</span><span class="font-label-mono text-label-mono text-secondary-fixed-dim">SYS.VER 4.2</span></div><nav class="flex flex-col space-y-0.5 px-space-xs" data-active-classes="bg-surface-container-high text-primary-fixed border-l-2 border-primary-container font-semibold shadow-inner"><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="command-overview" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">dashboard</span><span class="font-body-md text-body-md">Command Overview</span></div><span class="font-label-caps text-label-caps px-1.5 py-0.5 rounded bg-secondary-container/20 text-secondary border border-secondary/30">LIVE</span></a><a aria-current="page" class="group flex items-center justify-between px-space-sm py-space-xs rounded transition-all bg-surface-container-high text-primary-fixed border-l-2 border-primary-container font-semibold shadow-inner" data-path="live-flood-map" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">radar</span><span class="font-body-md text-body-md">Live Flood Map</span></div><span class="font-label-caps text-label-caps px-1.5 py-0.5 rounded bg-surface-container text-primary font-bold">ACTIVE</span></a><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="ai-predictions" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">memory</span><span class="font-body-md text-body-md">AI Predictions</span></div><span class="font-label-mono text-label-mono text-primary text-[10px]">98.4%</span></a><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="weather-intelligence" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">thunderstorm</span><span class="font-body-md text-body-md">Weather Intel</span></div></a><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="river-monitoring" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">waves</span><span class="font-body-md text-body-md">River Monitoring</span></div></a><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="emergency-alerts" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-error group-hover:text-error transition-colors">warning</span><span class="font-body-md text-body-md text-error">Emergency Alerts</span></div><span class="font-label-caps text-label-caps px-1.5 py-0.5 rounded bg-error text-on-error font-bold">3 NEW</span></a><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="historical-analytics" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">insights</span><span class="font-body-md text-body-md">Historical Analytics</span></div></a><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="incident-reports" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">description</span><span class="font-body-md text-body-md">Incident Reports</span></div></a><a class="group flex items-center justify-between px-space-sm py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-settings" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-lg text-outline group-hover:text-primary transition-colors">tune</span><span class="font-body-md text-body-md">System Settings</span></div></a></nav></div><div class="p-space-md border-t border-primary/15 bg-surface-container-lowest/80 flex flex-col gap-space-sm"><div class="flex flex-col gap-space-xs"><div class="flex justify-between items-center"><span class="font-label-caps text-label-caps uppercase text-outline">Sensor Array Mesh</span><span class="font-label-mono text-label-mono text-secondary-fixed-dim font-bold">99.1%</span></div><div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden"><div class="h-full bg-secondary-container w-[99.1%]"></div></div><span class="font-label-mono text-[10px] text-on-surface-variant">482 / 486 ACTIVE TELEMETRY NODES</span></div><a class="flex items-center justify-center gap-space-xs py-space-xs bg-surface-container-high border border-primary/20 rounded text-primary hover:bg-surface-variant hover:text-on-surface transition-colors" data-path="public-alert-portal" href="#"><span class="material-symbols-outlined text-sm">open_in_new</span><span class="font-label-caps text-label-caps uppercase">PUBLIC ALERT PORTAL</span></a></div></aside><div class="pl-64"><main class="relative w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full relative">
+<!-- Map Canvas & Geospatial Simulation Viewport (Z0 Tactical Space) -->
+<div class="relative w-full h-[calc(100vh-4rem)] overflow-hidden bg-surface-container-lowest select-none" id="tactical-viewport">
+<!-- Base Vector Bathymetric & Cartographic Map Canvas -->
+<div class="absolute inset-0 bg-surface-container-lowest overflow-hidden">
+<!-- Grid Reticle Overlay -->
+<div class="absolute inset-0 bg-[radial-gradient(#00d9ff_1px,transparent_1px)] [background-size:32px_32px] opacity-15 pointer-events-none"></div>
+<!-- Complex Vector Cartography: Mississippi Basin, Lake Pontchartrain, Canals & Inundation Plumes -->
+<svg class="absolute inset-0 w-full h-full object-cover" preserveaspectratio="xMidYMid slice" viewbox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter height="140%" id="neon-glow" width="140%" x="-20%" y="-20%">
+<fegaussianblur result="blur" stddeviation="4"></fegaussianblur>
+<fecomposite in="SourceGraphic" in2="blur" operator="over"></fecomposite>
+</filter>
+<filter height="160%" id="crimson-glow" width="160%" x="-30%" y="-30%">
+<fegaussianblur result="blur" stddeviation="6"></fegaussianblur>
+<fecomposite in="SourceGraphic" in2="blur" operator="over"></fecomposite>
+</filter>
+<lineargradient id="gradient-hazard-plume" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#ff4057" stop-opacity="0.55"></stop>
+<stop offset="45%" stop-color="#ff9d42" stop-opacity="0.4"></stop>
+<stop offset="75%" stop-color="#ffd166" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#21d6a3" stop-opacity="0.05"></stop>
+</lineargradient>
+<lineargradient id="gradient-river-glow" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#00d9ff"></stop>
+<stop offset="100%" stop-color="#26fedc"></stop>
+</lineargradient>
+</defs>
+<!-- Topographic Contour Isoclines -->
+<g fill="none" opacity="0.45" stroke="#3c494d" stroke-width="0.75">
+<path d="M-100,180 Q320,120 740,240 T1500,210 T1800,290"></path>
+<path d="M-100,260 Q360,190 820,310 T1600,280"></path>
+<path d="M-50,420 Q480,360 900,470 T1700,430"></path>
+<path d="M-80,680 Q520,620 980,720 T1750,680"></path>
+<path d="M-40,820 Q440,780 1020,860 T1650,810"></path>
+</g>
+<!-- Lake Pontchartrain Water Body Edge (Northern Boundary) -->
+<path d="M120,-40 C420,110 880,105 1320,-20 L1600,-40 L1600,90 C1280,180 840,165 320,120 Z" fill="#0e1c2e" opacity="0.8"></path>
+<path d="M120,-40 C420,110 880,105 1320,-20" fill="none" opacity="0.3" stroke="#00d9ff" stroke-width="1.5"></path>
+<!-- Inundation Hazard Polygon (Sector 7B Spillover Breach Zone) -->
+<path class="transition-all duration-700" d="M710,480 Q810,430 920,460 T1130,550 T1040,680 T840,720 T690,620 Z" fill="url(#gradient-hazard-plume)" id="inundation-polygon">
+<animate attributename="opacity" dur="4s" repeatcount="indefinite" values="0.85;0.65;0.85"></animate>
+</path>
+<path d="M760,510 Q840,470 940,500 T1020,590 T910,650 T750,590 Z" fill="#ff4057" fill-opacity="0.35" filter="url(#crimson-glow)"></path>
+<!-- Secondary Inundation Pocket (Gentilly Basin) -->
+<path d="M520,290 Q620,270 700,310 T680,390 T570,410 T490,360 Z" fill="#ff9d42" fill-opacity="0.25">
+<animate attributename="opacity" dur="5s" repeatcount="indefinite" values="0.5;0.25;0.5"></animate>
+</path>
+<!-- S-Curving Mississippi River Vector Spine -->
+<path d="M-40,360 C260,340 430,420 540,510 C680,630 690,740 850,780 C1010,820 1140,720 1280,640 C1410,560 1510,580 1680,610" fill="none" stroke="#0e1c2e" stroke-linecap="round" stroke-width="48"></path>
+<path d="M-40,360 C260,340 430,420 540,510 C680,630 690,740 850,780 C1010,820 1140,720 1280,640 C1410,560 1510,580 1680,610" fill="none" filter="url(#neon-glow)" opacity="0.9" stroke="url(#gradient-river-glow)" stroke-linecap="round" stroke-width="12"></path>
+<!-- River Flow Vector Pulse Dash -->
+<path d="M-40,360 C260,340 430,420 540,510 C680,630 690,740 850,780 C1010,820 1140,720 1280,640 C1410,560 1510,580 1680,610" fill="none" opacity="0.8" stroke="#ffffff" stroke-dasharray="14 36" stroke-width="3">
+<animate attributename="stroke-dashoffset" dur="3s" from="200" repeatcount="indefinite" to="0"></animate>
+</path>
+<!-- Drainage & Levee Canals (Industrial Canal, 17th St, London Ave) -->
+<path d="M850,780 L880,310 L940,-20" fill="none" opacity="0.75" stroke="#00d9ff" stroke-dasharray="6 4" stroke-width="4"></path>
+<path d="M620,460 L590,210" fill="none" opacity="0.65" stroke="#00d9ff" stroke-dasharray="4 4" stroke-width="3"></path>
+<path d="M720,490 L710,230" fill="none" opacity="0.65" stroke="#00d9ff" stroke-dasharray="4 4" stroke-width="3"></path>
+<!-- Evacuation Corridor Alpha (I-10 West / Pontchartrain Expressway) -->
+<g id="evac-corridor-route">
+<path d="M880,560 L780,520 L610,480 L420,440 L180,390 L-20,380" fill="none" opacity="0.95" stroke="#26fedc" stroke-dasharray="12 8" stroke-width="3.5">
+<animate attributename="stroke-dashoffset" dur="2s" from="100" repeatcount="indefinite" to="0"></animate>
+</path>
+<!-- Corridor Flow Direction Arrow Indicators -->
+<polygon fill="#26fedc" points="410,436 426,442 410,448"></polygon>
+<polygon fill="#26fedc" points="600,476 616,482 600,488"></polygon>
+<polygon fill="#26fedc" points="770,516 786,522 770,528"></polygon>
+</g>
+<!-- Evacuation Corridor Bravo (Hwy 90 Westbound) -->
+<g>
+<path d="M960,670 L860,700 L680,690 L480,640 L260,600 L-20,590" fill="none" opacity="0.7" stroke="#26fedc" stroke-dasharray="8 6" stroke-width="2.5">
+<animate attributename="stroke-dashoffset" dur="2.5s" from="70" repeatcount="indefinite" to="0"></animate>
+</path>
+</g>
+</svg>
+<!-- Tactical Breach Epicenter Pulse Ring (Lower Ninth Levee Sector 7B) -->
+<div class="absolute left-[54%] top-[57%] -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+<span class="absolute -inset-10 rounded-full bg-error/25 animate-ping opacity-75"></span>
+<span class="absolute -inset-6 rounded-full bg-error/40 animate-pulse"></span>
+<span class="relative flex h-6 w-6 rounded-full bg-error shadow-[0_0_24px_#ff4057] items-center justify-center">
+<span class="h-2 w-2 rounded-full bg-surface-container-lowest"></span>
+</span>
+</div>
+<!-- Placed Tactical Map Markers: 6 Hydrological River Gauges -->
+<!-- Gauge 1: Station 402 (Critical) -->
+<div class="absolute left-[54%] top-[54%] -translate-x-1/2 -translate-y-full cursor-pointer group z-20">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow-xl backdrop-blur flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span class="font-label-mono text-label-mono text-error font-bold whitespace-nowrap">STN-402: 14.8m [CRITICAL]</span>
+</div>
+<div class="w-px h-3 bg-error"></div>
+<div class="w-3 h-3 rounded-full bg-error shadow-[0_0_10px_#ff4057]"></div>
+</div>
+</div>
+<!-- Gauge 2: Carrollton Gauge (Elevated Warning) -->
+<div class="absolute left-[34%] top-[56%] -translate-x-1/2 -translate-y-full cursor-pointer group z-20">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow-xl backdrop-blur flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-[#ffd166]"></span>
+<span class="font-label-mono text-label-mono text-[#ffd166] font-bold whitespace-nowrap">STN-108: 11.2m [WARN]</span>
+</div>
+<div class="w-px h-2.5 bg-[#ffd166]"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-[#ffd166]"></div>
+</div>
+</div>
+<!-- Gauge 3: Algiers Lock (Nominal) -->
+<div class="absolute left-[44%] top-[68%] -translate-x-1/2 -translate-y-full cursor-pointer group z-20">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow-xl backdrop-blur flex items-center gap-space-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+<span class="font-label-mono text-[10px] text-secondary-fixed whitespace-nowrap">STN-224: 7.9m [NOM]</span>
+</div>
+<div class="w-px h-2 bg-secondary-fixed"></div>
+<div class="w-2 h-2 rounded-full bg-secondary-fixed"></div>
+</div>
+</div>
+<!-- Gauge 4: Industrial Canal Lock North (High Risk) -->
+<div class="absolute left-[57%] top-[34%] -translate-x-1/2 -translate-y-full cursor-pointer group z-20">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow-xl backdrop-blur flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-[#ff9d42] animate-pulse"></span>
+<span class="font-label-mono text-label-mono text-[#ff9d42] font-bold whitespace-nowrap">STN-319: 13.1m [HIGH]</span>
+</div>
+<div class="w-px h-2.5 bg-[#ff9d42]"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-[#ff9d42]"></div>
+</div>
+</div>
+<!-- Gauge 5: Bonnet Carré Spillway Inflow (Controlled) -->
+<div class="absolute left-[16%] top-[39%] -translate-x-1/2 -translate-y-full cursor-pointer group z-20">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow-xl backdrop-blur flex items-center gap-space-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-fixed-dim"></span>
+<span class="font-label-mono text-[10px] text-primary-fixed-dim whitespace-nowrap">BCS-GATE: 9.4m [FLOW]</span>
+</div>
+<div class="w-px h-2 bg-primary-fixed-dim"></div>
+<div class="w-2 h-2 rounded-full bg-primary-fixed-dim"></div>
+</div>
+</div>
+<!-- Gauge 6: Chalmette Surge Wall (Alert) -->
+<div class="absolute left-[69%] top-[72%] -translate-x-1/2 -translate-y-full cursor-pointer group z-20">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow-xl backdrop-blur flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-[#ff9d42]"></span>
+<span class="font-label-mono text-label-mono text-[#ff9d42] whitespace-nowrap">CHAL-04: 12.6m</span>
+</div>
+<div class="w-px h-2 bg-[#ff9d42]"></div>
+<div class="w-2 h-2 rounded-full bg-[#ff9d42]"></div>
+</div>
+</div>
+<!-- 4 Emergency Shelter Beacons (Shelter Alpha, Delta, Echo, Omega) -->
+<!-- Shelter Delta (Caernarvon / East Bank - High Load) -->
+<div class="absolute left-[73%] top-[52%] -translate-x-1/2 -translate-y-1/2 cursor-pointer z-20 group">
+<div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-surface-container-high/90 border border-secondary/50 shadow-[0_0_15px_rgba(38,254,220,0.3)]">
+<span class="material-symbols-outlined text-secondary-fixed text-base">local_hospital</span>
+<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-secondary-fixed animate-ping"></span>
+</div>
+<div class="absolute top-9 left-1/2 -translate-x-1/2 bg-surface-container-lowest/95 px-space-xs py-1 rounded shadow-lg backdrop-blur flex flex-col items-center whitespace-nowrap">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-bold">Shelter Delta</span>
+<div class="flex items-center gap-1">
+<span class="font-label-mono text-[10px] text-on-surface">84% Cap</span>
+<div class="w-8 h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="w-[84%] h-full bg-[#ffd166]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Shelter Alpha (Superdome Operations Center) -->
+<div class="absolute left-[47%] top-[45%] -translate-x-1/2 -translate-y-1/2 cursor-pointer z-20">
+<div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-surface-container-high/90 border border-secondary/50 shadow-[0_0_15px_rgba(38,254,220,0.3)]">
+<span class="material-symbols-outlined text-secondary-fixed text-base">shield</span>
+</div>
+<div class="absolute top-9 left-1/2 -translate-x-1/2 bg-surface-container-lowest/95 px-space-xs py-1 rounded shadow-lg backdrop-blur flex flex-col items-center whitespace-nowrap">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-bold">HQ Haven Alpha</span>
+<span class="font-label-mono text-[10px] text-on-surface">32% Cap • SECURE</span>
+</div>
+</div>
+<!-- Shelter Echo (Lakefront Aviation Command) -->
+<div class="absolute left-[62%] top-[20%] -translate-x-1/2 -translate-y-1/2 cursor-pointer z-20">
+<div class="relative flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high/90 border border-primary/40 shadow-md">
+<span class="material-symbols-outlined text-primary text-sm">flight_takeoff</span>
+</div>
+<div class="absolute top-8 left-1/2 -translate-x-1/2 bg-surface-container-lowest/95 px-space-xs py-0.5 rounded shadow-lg backdrop-blur flex flex-col items-center whitespace-nowrap">
+<span class="font-label-caps text-[9px] text-primary uppercase">Helo Port Echo</span>
+<span class="font-label-mono text-[9px] text-on-surface-variant">AIR MEDEVAC READY</span>
+</div>
+</div>
+<!-- Shelter West (Gretna Evac Rally Point) -->
+<div class="absolute left-[39%] top-[74%] -translate-x-1/2 -translate-y-1/2 cursor-pointer z-20">
+<div class="relative flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high/90 border border-secondary/40 shadow-md">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-sm">home_pin</span>
+</div>
+<div class="absolute top-8 left-1/2 -translate-x-1/2 bg-surface-container-lowest/95 px-space-xs py-0.5 rounded shadow-lg backdrop-blur flex flex-col items-center whitespace-nowrap">
+<span class="font-label-caps text-[9px] text-secondary-fixed-dim uppercase">Rally West Delta</span>
+<span class="font-label-mono text-[9px] text-on-surface-variant">51% Cap</span>
+</div>
+</div>
+<!-- Inundation Depth Flag Tagged Directly in High Zone -->
+<div class="absolute left-[59%] top-[64%] bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow border-l-2 border-error backdrop-blur pointer-events-none flex items-center gap-1">
+<span class="material-symbols-outlined text-error text-xs">water</span>
+<span class="font-label-mono text-label-mono text-error font-bold">DEPTH: 2.85m</span>
+</div>
+<div class="absolute left-[49%] top-[33%] bg-surface-container-lowest/90 px-space-xs py-0.5 rounded shadow border-l-2 border-[#ff9d42] backdrop-blur pointer-events-none flex items-center gap-1">
+<span class="material-symbols-outlined text-[#ff9d42] text-xs">water</span>
+<span class="font-label-mono text-[10px] text-[#ff9d42] font-semibold">DEPTH: 0.65m</span>
+</div>
+<!-- Dynamic Coordinates HUD Overlay Reticle -->
+<div class="absolute top-4 left-1/2 -translate-x-1/2 px-space-md py-space-xs rounded bg-surface-container-lowest/80 backdrop-blur-md flex items-center gap-space-md pointer-events-none">
+<span class="flex items-center gap-1 font-label-mono text-label-mono text-primary">
+<span class="material-symbols-outlined text-xs text-primary animate-spin">cyclone</span>
+          RADAR REFLECTIVITY: +52 dBZ (TORRENTIAL)
+        </span>
+<span class="h-3 w-px bg-outline-variant"></span>
+<span class="font-label-mono text-label-mono text-secondary-fixed-dim">
+          MODEL: SLOSH-HYDRO V8.9 • CONFIDENCE 96.8%
+        </span>
+</div>
+</div>
+<!-- HUD PANE 1: Top-Left Tactical Map Layer & Filter HUD (Z2 Floating Pane) -->
+<div class="absolute top-4 left-4 w-72 bg-surface-container-low/90 backdrop-blur-xl rounded-lg shadow-2xl p-space-md z-30 flex flex-col gap-space-sm border-t border-primary/20">
+<!-- Panel Header with HUD Corner Accent -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-base">layers</span>
+<span class="font-headline-sm text-headline-sm text-primary uppercase">Tactical Overlays</span>
+</div>
+<span class="font-label-mono text-[10px] text-outline">GEO.REV 12</span>
+</div>
+<!-- Layer Micro-Switches -->
+<div class="flex flex-col gap-1.5">
+<!-- Inundation Layer -->
+<label class="flex items-center justify-between px-space-sm py-1.5 rounded bg-surface-container/60 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-sm bg-error"></span>
+<span class="font-body-sm text-body-sm text-on-surface">Flood Inundation Model</span>
+</div>
+<input checked="" class="accent-primary-container h-3.5 w-3.5 cursor-pointer" type="checkbox"/>
+</label>
+<!-- Doppler Precipitation -->
+<label class="flex items-center justify-between px-space-sm py-1.5 rounded bg-surface-container/60 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-sm bg-[#00d9ff]"></span>
+<span class="font-body-sm text-body-sm text-on-surface">Doppler Radar (NEXRAD)</span>
+</div>
+<input checked="" class="accent-primary-container h-3.5 w-3.5 cursor-pointer" type="checkbox"/>
+</label>
+<!-- USGS Sensor Grid -->
+<label class="flex items-center justify-between px-space-sm py-1.5 rounded bg-surface-container/60 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-sm bg-secondary-fixed"></span>
+<span class="font-body-sm text-body-sm text-on-surface">USGS Stream Gauges (486)</span>
+</div>
+<input checked="" class="accent-primary-container h-3.5 w-3.5 cursor-pointer" type="checkbox"/>
+</label>
+<!-- Evacuation Routes -->
+<label class="flex items-center justify-between px-space-sm py-1.5 rounded bg-surface-container/60 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-sm bg-secondary-container"></span>
+<span class="font-body-sm text-body-sm text-on-surface">Evacuation Corridors</span>
+</div>
+<input checked="" class="accent-primary-container h-3.5 w-3.5 cursor-pointer" type="checkbox"/>
+</label>
+<!-- Critical Infrastructure -->
+<label class="flex items-center justify-between px-space-sm py-1.5 rounded bg-surface-container/60 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-sm bg-tertiary-fixed-dim"></span>
+<span class="font-body-sm text-body-sm text-on-surface">Critical Infrastructure</span>
+</div>
+<input checked="" class="accent-primary-container h-3.5 w-3.5 cursor-pointer" type="checkbox"/>
+</label>
+</div>
+<!-- Basemap Mode Selector -->
+<div class="pt-space-xs flex flex-col gap-1.5">
+<span class="font-label-caps text-label-caps uppercase text-outline">Base Surface Renderer</span>
+<div class="grid grid-cols-2 gap-1 bg-surface-container-lowest p-0.5 rounded">
+<button class="py-1 px-2 text-center rounded font-label-caps text-[10px] bg-primary-container text-on-primary-fixed font-bold shadow-sm" type="button">VECTOR DARK</button>
+<button class="py-1 px-2 text-center rounded font-label-caps text-[10px] text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" type="button">SENTINEL-1C SAR</button>
+</div>
+</div>
+<!-- Layer Opacity Slider -->
+<div class="flex flex-col gap-1 pt-1">
+<div class="flex justify-between items-center font-label-caps text-label-caps text-outline uppercase">
+<span>Inundation Mesh Alpha</span>
+<span class="text-primary font-label-mono">75%</span>
+</div>
+<input class="w-full h-1 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary-container" max="100" min="0" type="range" value="75"/>
+</div>
+<!-- Map Quick Actions -->
+<div class="flex items-center gap-1.5 pt-space-xs">
+<button class="flex-1 flex items-center justify-center gap-1 py-1 rounded bg-surface-container hover:bg-surface-variant text-primary font-label-caps text-label-caps transition-colors" title="Center on Incident" type="button">
+<span class="material-symbols-outlined text-xs">my_location</span>
+          CENTER
+        </button>
+<button class="flex-1 flex items-center justify-center gap-1 py-1 rounded bg-surface-container hover:bg-surface-variant text-on-surface-variant font-label-caps text-label-caps transition-colors" title="Reset Camera" type="button">
+<span class="material-symbols-outlined text-xs">restart_alt</span>
+          RESET
+        </button>
+<button class="flex-1 flex items-center justify-center gap-1 py-1 rounded bg-surface-container hover:bg-surface-variant text-on-surface-variant font-label-caps text-label-caps transition-colors" title="3D Bathymetry Tilt" type="button">
+<span class="material-symbols-outlined text-xs">view_in_ar</span>
+          3D TILT
+        </button>
+</div>
+</div>
+<!-- HUD PANE 2: Top-Right Spatial Telemetry Inspector (Z2 Floating Detail Pane) -->
+<div class="absolute top-4 right-4 w-96 bg-surface-container-low/95 backdrop-blur-xl rounded-lg shadow-2xl p-space-md z-30 flex flex-col gap-space-md border-t border-error/40">
+<!-- Search Sector / Node Query Bar -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-2.5 text-outline text-sm">search</span>
+<input class="w-full pl-8 pr-20 py-1.5 bg-surface-container-lowest text-on-surface rounded font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary-container" placeholder="Search parish, coordinates, or sensor ID..." type="text" value="Sector 7B // Lower Ninth Levee Breach"/>
+<span class="absolute right-2 font-label-mono text-[9px] px-1 py-0.5 bg-surface-container-high rounded text-primary">TARGET</span>
+</div>
+<!-- Target Telemetry Badge -->
+<div class="bg-error-container/20 rounded p-space-sm flex flex-col gap-space-xs border-l-4 border-error">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-error uppercase font-bold tracking-wider">CRITICAL HAZARD DETECTED</span>
+<span class="flex h-2 w-2 rounded-full bg-error animate-ping"></span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">Lower Ninth Levee 7B</span>
+<span class="font-label-mono text-label-mono text-error font-bold">DEFCON 1</span>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant">LAT 29°57'08" N • LON 90°00'44" W • ORLEANS PARISH</span>
+</div>
+<!-- Real-Time Physical Metrics Matrix -->
+<div class="grid grid-cols-2 gap-space-xs">
+<!-- Inundation Depth -->
+<div class="bg-surface-container/70 p-space-sm rounded flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase">Water Depth</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-telemetry-value-lg text-telemetry-value-lg text-on-surface">1.85</span>
+<span class="font-label-mono text-label-mono text-primary">m</span>
+</div>
+<span class="font-label-mono text-[10px] text-error flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[10px]">arrow_upward</span> +0.42m / hr
+          </span>
+</div>
+<!-- Flow Velocity -->
+<div class="bg-surface-container/70 p-space-sm rounded flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase">Flow Velocity</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-telemetry-value-lg text-telemetry-value-lg text-on-surface">3.40</span>
+<span class="font-label-mono text-label-mono text-secondary-fixed">m/s</span>
+</div>
+<span class="font-label-mono text-[10px] text-error flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[10px]">speed</span> High Turbidity
+          </span>
+</div>
+<!-- Breached Section Length -->
+<div class="bg-surface-container/70 p-space-sm rounded flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase">Breach Span</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-telemetry-value-lg text-telemetry-value-lg text-error">42.6</span>
+<span class="font-label-mono text-label-mono text-outline">m</span>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant">STRUCTURAL COLLAPSE</span>
+</div>
+<!-- Crest Risk Assessment -->
+<div class="bg-surface-container/70 p-space-sm rounded flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase">AI Breach Risk</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-telemetry-value-lg text-telemetry-value-lg text-error">91.4%</span>
+</div>
+<span class="font-label-mono text-[10px] text-error">IMMINENT CREST 22m</span>
+</div>
+</div>
+<!-- Infrastructure Correlation & Status -->
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">Correlated Infrastructure</span>
+<div class="flex items-center justify-between p-space-xs rounded bg-surface-container-lowest/80">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">water_pump</span>
+<span class="font-body-sm text-body-sm text-on-surface">Pump Stn #6 (Broad St)</span>
+</div>
+<span class="font-label-mono text-[10px] px-1 py-0.5 rounded bg-error-container text-on-error-container font-bold">100% OVERLOAD</span>
+</div>
+<div class="flex items-center justify-between p-space-xs rounded bg-surface-container-lowest/80">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-sm">traffic</span>
+<span class="font-body-sm text-body-sm text-on-surface">Claiborne Ave Inflow</span>
+</div>
+<span class="font-label-mono text-[10px] px-1 py-0.5 rounded bg-error text-on-error font-bold">IMPASSABLE</span>
+</div>
+</div>
+<!-- Evacuation Directive Notice -->
+<div class="p-space-sm bg-surface-container-highest/60 rounded flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-error font-bold uppercase">Civil Defense Status</span>
+<span class="font-label-mono text-[10px] text-on-surface-variant">DISPATCHED 14m AGO</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+          Mandatory evacuation ordered for Zones 7A through 7E. All vehicular routes routed West via Corridor Alpha (I-10).
+        </p>
+</div>
+<!-- Primary Inspector Action Button -->
+<button class="w-full flex items-center justify-center gap-space-xs py-2 bg-primary-container text-on-primary-fixed rounded font-label-caps text-label-caps uppercase font-bold tracking-wider hover:bg-secondary-container transition-all shadow-[0_0_16px_rgba(0,217,255,0.4)]" type="button">
+<span class="material-symbols-outlined text-sm">broadcast_on_personal</span>
+        BROADCAST CITIZEN CELL-ALERT
+      </button>
+</div>
+<!-- HUD PANE 3: Bottom-Center 24-Hour Time-Scrubber & Temporal Simulation Bar (Z2) -->
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 w-11/12 max-w-4xl bg-surface-container-low/95 backdrop-blur-xl rounded-xl shadow-2xl p-space-md z-30 flex flex-col gap-space-sm border-b border-primary/20">
+<!-- Simulation Status Bar & Accumulation Curve Sparkline -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<button class="flex items-center justify-center w-8 h-8 rounded-full bg-primary-container text-on-primary-fixed hover:bg-secondary-container transition-colors shadow" title="Play Simulation" type="button">
+<span class="material-symbols-outlined text-lg">play_arrow</span>
+</button>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Temporal Flood Projection</span>
+<span class="px-1.5 py-0.5 rounded bg-primary/20 text-primary font-label-caps text-[9px] font-bold">HYDRO-LSTM AI</span>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant">TIMELINE STEP: +15 MIN INTERVALS</span>
+</div>
+</div>
+<!-- Live Rain Accumulation Peak Indicator -->
+<div class="flex items-center gap-space-md">
+<div class="h-6 w-36 relative flex items-end">
+<!-- Inline Mini Sparkline Chart for Precip Trend -->
+<svg class="w-full h-full text-primary" fill="none" preserveaspectratio="none" viewbox="0 0 100 24">
+<path d="M0,22 Q20,18 40,12 T60,5 T80,18 T100,23" fill="none" stroke="#00d9ff" stroke-width="2"></path>
+<path d="M0,22 Q20,18 40,12 T60,5 T80,18 T100,23 L100,24 L0,24 Z" fill="url(#sparkline-fill)" opacity="0.25"></path>
+<defs>
+<lineargradient id="sparkline-fill" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00d9ff"></stop>
+<stop offset="100%" stop-color="transparent"></stop>
+</lineargradient>
+</defs>
+<!-- Current T0 Mark -->
+<circle cx="50" cy="8" fill="#ff4057" r="2.5"></circle>
+</svg>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-label-caps text-label-caps text-outline uppercase">Projected Crest</span>
+<span class="font-label-mono text-label-mono text-error font-bold">T+02:45 HRS (15.2m)</span>
+</div>
+</div>
+</div>
+<!-- Time Slider Rail & Markers -->
+<div class="relative w-full flex flex-col pt-1">
+<input class="w-full h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary-container" max="12" min="-12" step="1" type="range" value="0"/>
+<!-- Timeline Hour Marks (-12h, -6h, T0 LIVE, +6h, +12h) -->
+<div class="flex justify-between items-center pt-1.5 font-label-mono text-[10px] text-outline">
+<span class="hover:text-primary cursor-pointer">T-12h (02:30 UTC)</span>
+<span class="hover:text-primary cursor-pointer">T-6h (08:30)</span>
+<span class="text-secondary-fixed font-bold flex items-center gap-1 bg-surface-container-highest px-2 py-0.5 rounded shadow">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-pulse"></span>
+            T0 LIVE (14:32 UTC)
+          </span>
+<span class="hover:text-primary cursor-pointer text-primary">T+6h (20:30)</span>
+<span class="hover:text-primary cursor-pointer text-error">T+12h (02:30 +1D)</span>
+</div>
+</div>
+</div>
+<!-- HUD PANE 4: Bottom-Right Tactical Map Legend & Telemetry Indices (Z2) -->
+<div class="absolute bottom-4 right-4 bg-surface-container-low/95 backdrop-blur-xl rounded-lg shadow-2xl p-space-sm z-30 flex flex-col gap-2 max-w-xs border-l border-primary/20">
+<!-- Coordinate Tracker -->
+<div class="flex items-center gap-1.5 text-outline">
+<span class="material-symbols-outlined text-xs text-primary">pin_drop</span>
+<span class="font-label-mono text-[10px] text-on-surface" id="coord-tracker">CURSOR: 29°57'12" N, 90°04'30" W</span>
+</div>
+<div class="flex items-center justify-between text-[10px] font-label-mono text-outline border-t border-surface-container-highest pt-1">
+<span>ELEV: -1.2m NAVD88</span>
+<span class="text-secondary-fixed-dim">SLOPE: 0.04°</span>
+</div>
+<!-- Inundation Risk Spectrum Heat Gradient Bar -->
+<div class="flex flex-col gap-1 pt-0.5">
+<div class="flex justify-between items-center font-label-caps text-[9px] text-outline uppercase tracking-wider">
+<span>Nominal (0%)</span>
+<span>Breach (100%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-gradient-to-r from-[#21d6a3] via-[#ffd166] via-[#ff9d42] to-[#ff4057]"></div>
+</div>
+<!-- Quick Icon Reference -->
+<div class="grid grid-cols-2 gap-1 pt-1 text-[10px] font-body-sm text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>Critical Breach</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#ff9d42]"></span>
+<span>Overtopping</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+<span>Safe Refuge</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#00d9ff]"></span>
+<span>Active Flow</span>
+</div>
+</div>
+</div>
+<!-- Zoom & Map Orientation Reticle Controls (Floating Middle-Right) -->
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex flex-col gap-1 bg-surface-container-low/90 backdrop-blur-md p-1 rounded-lg shadow-xl z-20">
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-primary transition-colors" title="Zoom In" type="button">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+<div class="h-px w-full bg-surface-container-highest"></div>
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-primary transition-colors" title="Zoom Out" type="button">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<div class="h-px w-full bg-surface-container-highest"></div>
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-secondary-fixed font-label-mono text-xs font-bold transition-colors" title="North Align" type="button">
+        N
+      </button>
+<div class="h-px w-full bg-surface-container-highest"></div>
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Full Screen View" type="button">
+<span class="material-symbols-outlined text-sm">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Simple coordinate tracking simulation on mousemove
+  const viewport = document.getElementById('tactical-viewport');
+  const coordTracker = document.getElementById('coord-tracker');
+  
+  if (viewport && coordTracker) {
+    viewport.addEventListener('mousemove', (e) => {
+      const rect = viewport.getBoundingClientRect();
+      const xRatio = ((e.clientX - rect.left) / rect.width);
+      const yRatio = ((e.clientY - rect.top) / rect.height);
+      
+      const lat = (30.0500 - (yRatio * 0.2000)).toFixed(4);
+      const lon = (90.1500 - (xRatio * 0.2500)).toFixed(4);
+      
+      coordTracker.innerText = `CURSOR: ${lat}° N, ${lon}° W`;
+    });
+  }
+</script></main></div></body></html>

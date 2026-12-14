@@ -1,0 +1,6 @@
+model,threshold,roc_auc,pr_auc,brier,precision,recall,f1,onset_positives,onset_recall,onset_precision,onset_pr_auc
+Persistence (already above warning),0.5,0.9592,0.9084,0.0032,0.9855,0.9189,0.951,24,0.0,0.0,0.0028
+Logistic regression,0.87,0.9999,0.9967,0.0057,0.9245,0.9932,0.9577,24,0.9167,0.5238,0.8791
+Random forest,0.482,0.9999,0.9976,0.0026,0.8909,0.9932,0.9393,24,0.9167,0.4074,0.8618
+LSTM (raw),0.768,0.9987,0.9587,0.0091,0.8082,0.9966,0.8926,24,0.9583,0.2584,0.2512
+LSTM (calibrated),0.231,0.9974,0.8716,0.006,0.8104,0.9966,0.8939,24,0.9583,0.2614,0.2998

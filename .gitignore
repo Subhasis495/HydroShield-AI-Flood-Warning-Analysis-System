@@ -1,0 +1,52 @@
+# Node.js / React / Vite
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+.vite/
+.npm
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Python / ML
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+**/.venv/
+env/
+venv/
+**/venv/
+.pytest_cache/
+*.h5
+*.keras
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/processed/*
+!ml/data/processed/.gitkeep
+
+# Environment & Secrets (protect all .env files in every directory)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+
+# Testing & Coverage
+coverage/
+.nyc_output/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

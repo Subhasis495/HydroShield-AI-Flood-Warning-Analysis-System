@@ -1,0 +1,109 @@
+{
+  "model_name": "lstm_flood_classifier",
+  "model_version": "lstm_v2.0_synthetic_demo",
+  "data_source": "SYNTHETIC",
+  "is_demo_model": true,
+  "evaluation_date_utc": "2026-12-12T12:11:50.283566+00:00",
+  "test_year": 2023,
+  "horizon_hours": 6,
+  "test_samples": 8731,
+  "test_positives": 296,
+  "accuracy": 0.9919825907685259,
+  "precision": 0.8104395604395604,
+  "recall": 0.9966216216216216,
+  "f1_score": 0.8939393939393939,
+  "roc_auc": 0.9973854114932953,
+  "pr_auc": 0.8715628532672053,
+  "brier_score": 0.005960176233202219,
+  "decision_threshold": 0.23076923191547394,
+  "true_positives": 295,
+  "false_positives": 69,
+  "false_negatives": 1,
+  "true_negatives": 8366,
+  "confusion_matrix": [
+    [
+      8366,
+      69
+    ],
+    [
+      1,
+      295
+    ]
+  ],
+  "onset_subset": {
+    "positives": 24,
+    "recall": 0.9583333333333334,
+    "precision": 0.26136363636363635
+  },
+  "baselines": {
+    "Persistence (already above warning)": {
+      "threshold": 0.5,
+      "roc_auc": 0.9592223521684102,
+      "pr_auc": 0.9083500794495601,
+      "brier": 0.003206963692589623,
+      "precision": 0.9855072463768116,
+      "recall": 0.918918918918919,
+      "f1": 0.951048951048951,
+      "onset_positives": 24.0,
+      "onset_recall": 0.0,
+      "onset_precision": 0.0,
+      "onset_pr_auc": 0.0028385570668243644
+    },
+    "Logistic regression": {
+      "threshold": 0.87,
+      "roc_auc": 0.9998758390874574,
+      "pr_auc": 0.9967096742174677,
+      "brier": 0.005711085628718138,
+      "precision": 0.9245283018867925,
+      "recall": 0.9932432432432432,
+      "f1": 0.9576547231270358,
+      "onset_positives": 24.0,
+      "onset_recall": 0.9166666666666666,
+      "onset_precision": 0.5238095238095238,
+      "onset_pr_auc": 0.8791362396883553
+    },
+    "Random forest": {
+      "threshold": 0.482,
+      "roc_auc": 0.9999058780179112,
+      "pr_auc": 0.9976328743765076,
+      "brier": 0.0026432772744373638,
+      "precision": 0.8909090909090909,
+      "recall": 0.9932432432432432,
+      "f1": 0.939297124600639,
+      "onset_positives": 24.0,
+      "onset_recall": 0.9166666666666666,
+      "onset_precision": 0.4074074074074074,
+      "onset_pr_auc": 0.8618208887231023
+    },
+    "LSTM (raw)": {
+      "threshold": 0.768,
+      "roc_auc": 0.9986582611063938,
+      "pr_auc": 0.958746332922201,
+      "brier": 0.00909325573593378,
+      "precision": 0.8082191780821918,
+      "recall": 0.9966216216216216,
+      "f1": 0.8925869894099848,
+      "onset_positives": 24.0,
+      "onset_recall": 0.9583333333333334,
+      "onset_precision": 0.25842696629213485,
+      "onset_pr_auc": 0.2512021788166265
+    }
+  },
+  "feature_importance_rf": {
+    "river_level": 0.29039098716623973,
+    "distance_to_warning": 0.271138889314014,
+    "distance_to_danger": 0.24347736120124702,
+    "rainfall_72h": 0.08291391154910824,
+    "humidity": 0.043083778180781164,
+    "rainfall_24h": 0.01744474413957512,
+    "rainfall_12h": 0.013715735424417645,
+    "rainfall_3h": 0.01125669253490236,
+    "river_level_change_6h": 0.006157540881863871,
+    "rainfall_6h": 0.005718255185551613,
+    "rainfall_1h": 0.005094683013489585,
+    "river_level_change_3h": 0.004282371751130343,
+    "river_level_change_1h": 0.003910873024550425,
+    "temperature": 0.0014141766331289924
+  },
+  "note": "DEMO MODEL trained on synthetic data - do not use for real alerts."
+}

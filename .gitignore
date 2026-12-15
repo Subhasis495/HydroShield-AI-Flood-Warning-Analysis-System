@@ -26,6 +26,7 @@ venv/
 .pytest_cache/
 *.h5
 *.keras
+!ml/models/artifacts/*.keras
 ml/data/raw/*
 !ml/data/raw/.gitkeep
 ml/data/processed/*
